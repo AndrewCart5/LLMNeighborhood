@@ -10,8 +10,9 @@ assess the accuracy of the model trained on the data. They do not independently
 verify that the training data's labels are correct.
 
 Install PyTorch and Ultralytics, and provide a dataset YAML file with `train`,
-`val`, and `test` splits, class names, and paths to the labeled dataset. The
-dataset and YAML file are not included in this repository.
+`val`, and `test` splits, class names, and paths to the labeled dataset.
+`TrainedImages` contains a subset of the images used to train the YOLO11 model;
+the complete dataset and YAML file are not included in this repository.
 
 ```bash
 pip install torch ultralytics
