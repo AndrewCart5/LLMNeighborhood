@@ -1,5 +1,5 @@
 #                                           YoloV11Trained
-The trained weights for a yolov11 model trained to detect 
+The trained weights for a yolov11 model trained to detect environmental indicators
 
 ## Training, validation, and testing
 
