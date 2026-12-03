@@ -21,3 +21,10 @@ python train_validate.py --data /path/to/dataset.yaml
 By default, training starts from `yolo11n.pt`. To fine-tune the weights in this
 repository instead, add `--model best.pt`. CUDA is used when available;
 otherwise training runs on the CPU.
+
+## Claude Opus 4.7 evaluation
+
+`Claude4.7OpusPrompt.py` sends images listed in an Excel file to Claude Opus 4.7
+and saves its responses to `road_analysis_results.csv`. The responses can be
+compared with the labeled data to assess accuracy; the script does not perform
+that comparison or calculate an accuracy score.
